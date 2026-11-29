@@ -1,0 +1,5 @@
+body { font-family: system-ui, sans-serif; margin: 2rem; max-width: 760px; }
+label { display: inline-block; width: 110px; margin: 6px 0; }
+input { padding: 4px 6px; margin: 4px 0; }
+button { margin-top: 8px; padding: 6px 16px; cursor: pointer; }
+h1 { font-size: 1.4rem; margin-top: 2rem; }
